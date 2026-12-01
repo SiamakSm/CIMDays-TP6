@@ -18,3 +18,10 @@
   role: "Enseignante-chercheuse"
   topic: "Multimédia interactif"
   bio: "Elle s'intéresse aux interfaces immersives et aux nouvelles formes d'interaction."
+
+- id: leo-marchand
+  name: "Leo Marchand"
+  affiliation: "FFN"
+  role: "sportif pro"
+  topic: "Natation"
+  bio: "Il s'intéresse aux performances."
