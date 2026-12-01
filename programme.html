@@ -40,9 +40,13 @@ title: Programme
         {% for talk in session.talks %}
         <div class="border-top pt-2 mt-2">
           {% assign speaker = site.data.speakers | where: "id", talk.speaker | first %}
+          {% if speaker %}
           Titre: {{ talk.title }} Speaker: {{ speaker.name }} ({{ speaker.affiliation }})
           <!-- TODO : afficher le titre de la communication -->
           <!-- TODO : retrouver et afficher l'intervenant -->
+          {% else %}
+          <div class="text-danger"> Intervenant à définir</div>
+          {% endif %}
         </div>
         {% endfor %}
       </div>
