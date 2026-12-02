@@ -1,0 +1,13 @@
+- id: sophie-leroy
+  name: "Sophie Leroy"
+  organization: "Université Lumière Lyon 2"
+  role: "Étudiante en Master CIM"
+- id: thomas-petit
+  name: "Thomas Petit"
+  organization: "Studio PixelLab"
+  role: "Développeur"
+- id: nadia-bensaid
+  name: "Nadia Bensaid"
+  organization: "Laboratoire LIRIS"
+  role: "Doctorante"
+

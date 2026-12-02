@@ -1,0 +1,25 @@
+---
+layout: default
+title: Participants
+---
+
+<section class="page-header">
+    <div class="container">
+        <h1>Participants</h1>
+        <p>Découvrez les personnes présentes à cette journée.</p>
+    </div>
+</section>
+
+<section class="container">
+    <div class="row">
+        {% for p in site.data.participants %}
+        <div class="col-md-6 col-lg-4">
+            <div class="speaker-card">
+                <h3>{{ p.name }}</h3>
+                <p>{{ p.role }}</p>
+                <p>{{ p.organization }}</p>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</section>
